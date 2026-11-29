@@ -4,38 +4,38 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Loca App - Download Now</title>
-    
+
     <!-- Tab Favicon -->
     <link rel="icon" type="image/jpeg" href="loca_icon.jpeg">
-    
+
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
-        body { 
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-            display: flex; 
-            justify-content: center; 
-            align-items: center; 
-            min-height: 100vh; 
-            padding: 30px 20px; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 30px 20px;
             color: #fff;
         }
-        .card { 
-            background: rgba(255, 255, 255, 0.05); 
+        .card {
+            background: rgba(255, 255, 255, 0.05);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
-            padding: 40px 24px; 
-            border-radius: 24px; 
+            padding: 36px 24px;
+            border-radius: 24px;
             border: 1px solid rgba(255, 255, 255, 0.1);
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3); 
-            text-align: center; 
-            max-width: 520px; 
-            width: 100%; 
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            max-width: 560px;
+            width: 100%;
         }
         .app-icon {
-            width: 110px;
-            height: 110px;
+            width: 105px;
+            height: 105px;
             border-radius: 22px;
             object-fit: cover;
             margin: 0 auto 16px;
@@ -45,8 +45,8 @@
         }
         h1 { color: #ffffff; font-size: 30px; margin-bottom: 6px; font-weight: 700; }
         .tagline { color: #38bdf8; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 1.2px; margin-bottom: 14px; }
-        p { color: #94a3b8; font-size: 15px; margin-bottom: 24px; line-height: 1.5; }
-        
+        p { color: #94a3b8; font-size: 15px; margin-bottom: 22px; line-height: 1.5; }
+
         .features {
             display: flex;
             justify-content: space-around;
@@ -58,7 +58,6 @@
         .feature-item { font-size: 13px; color: #cbd5e1; }
         .feature-item i { display: block; font-size: 18px; color: #38bdf8; margin-bottom: 6px; }
 
-        /* App Screenshots Showcase */
         .showcase-title {
             font-size: 14px;
             color: #38bdf8;
@@ -78,13 +77,8 @@
             scrollbar-color: #38bdf8 transparent;
             -webkit-overflow-scrolling: touch;
         }
-        .screenshots-grid::-webkit-scrollbar {
-            height: 6px;
-        }
-        .screenshots-grid::-webkit-scrollbar-thumb {
-            background-color: #38bdf8;
-            border-radius: 10px;
-        }
+        .screenshots-grid::-webkit-scrollbar { height: 6px; }
+        .screenshots-grid::-webkit-scrollbar-thumb { background-color: #38bdf8; border-radius: 10px; }
         .screenshot-card {
             flex: 0 0 130px;
             border-radius: 12px;
@@ -93,50 +87,92 @@
             box-shadow: 0 4px 12px rgba(0,0,0,0.3);
             background: rgba(0,0,0,0.2);
         }
-        .screenshot-card img {
-            width: 100%;
-            height: auto;
-            display: block;
-            border-radius: 12px;
-        }
+        .screenshot-card img { width: 100%; height: auto; display: block; border-radius: 12px; }
 
-        .btn { 
-            background: linear-gradient(135deg, #2563eb, #1d4ed8); 
-            color: white; 
-            padding: 16px 28px; 
-            text-decoration: none; 
-            border-radius: 12px; 
-            font-weight: 600; 
-            font-size: 16px; 
-            display: flex; 
+        .btn {
+            background: linear-gradient(135deg, #2563eb, #1d4ed8);
+            color: white;
+            padding: 15px 24px;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 16px;
+            display: flex;
             align-items: center;
             justify-content: center;
             gap: 10px;
-            transition: all 0.3s ease; 
+            transition: all 0.3s ease;
             box-shadow: 0 4px 15px rgba(37, 99, 235, 0.4);
+            margin-bottom: 24px;
         }
-        .btn:hover { 
+        .btn:hover {
             transform: translateY(-2px);
             box-shadow: 0 8px 25px rgba(37, 99, 235, 0.6);
             background: linear-gradient(135deg, #1d4ed8, #1e40af);
         }
+
+        .legal-box {
+            text-align: left;
+            border-top: 1px solid rgba(255, 255, 255, 0.12);
+            padding-top: 20px;
+            margin-top: 8px;
+        }
+        .policy-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 14px;
+        }
+        .policy-btn {
+            background: rgba(255, 255, 255, 0.08);
+            color: #e2e8f0;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            padding: 7px 12px;
+            border-radius: 8px;
+            font-size: 12px;
+            cursor: pointer;
+        }
+        .policy-btn.active {
+            background: #2563eb;
+            border-color: #38bdf8;
+            color: #fff;
+        }
+        .policy-content {
+            background: rgba(0, 0, 0, 0.25);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 12px;
+            padding: 14px;
+            font-size: 13px;
+            color: #cbd5e1;
+            line-height: 1.55;
+            margin-bottom: 16px;
+        }
+        .policy-content h3 {
+            color: #fff;
+            font-size: 14px;
+            margin-bottom: 6px;
+        }
+        .contact-info {
+            font-size: 12.5px;
+            color: #94a3b8;
+            line-height: 1.6;
+        }
+        .contact-info strong { color: #e2e8f0; }
     </style>
 </head>
 <body>
     <div class="card">
-        <!-- Main Logo -->
         <img src="loca_icon.jpeg?v=1" alt="Loca App Logo" class="app-icon">
         <h1>Loca App</h1>
         <div class="tagline">Local Market Online</div>
         <p>Aapke local market ka apna app. Niche diye button par click karke direct APK download karein.</p>
-        
+
         <div class="features">
             <div class="feature-item"><i class="fa-solid fa-bolt"></i> Fast</div>
             <div class="feature-item"><i class="fa-solid fa-shield-halved"></i> Secure</div>
             <div class="feature-item"><i class="fa-solid fa-bag-shopping"></i> Local</div>
         </div>
 
-        <!-- Screenshots Preview Section -->
         <div class="showcase-title"><i class="fa-solid fa-mobile-screen"></i> App Preview</div>
         <div class="screenshots-grid">
             <div class="screenshot-card"><img src="s1.jpeg" alt="Market Highlights"></div>
@@ -147,10 +183,52 @@
             <div class="screenshot-card"><img src="s6.jpeg" alt="Order History"></div>
         </div>
 
-        <!-- Direct APK Download Link -->
         <a href="https://github.com/pushkartripathi0097-bot/loca/releases/latest/download/app-release.apk" class="btn">
             <i class="fa-solid fa-download"></i> Download Loca APK
         </a>
+
+        <!-- Policies & Contact Section for Payment Gateway Verification -->
+        <div class="legal-box">
+            <div class="policy-tabs">
+                <button type="button" class="policy-btn active" onclick="showPolicy('privacy', this)">Privacy Policy</button>
+                <button type="button" class="policy-btn" onclick="showPolicy('terms', this)">Terms & Conditions</button>
+                <button type="button" class="policy-btn" onclick="showPolicy('refund', this)">Refund & Cancellation</button>
+            </div>
+
+            <div id="policy-privacy" class="policy-content">
+                <h3>Privacy Policy</h3>
+                Loca collects basic account and listing information required to operate local marketplace features, such as contact details, product listings, and order/account preferences. We do not sell personal data to third parties. Data is used solely for platform functionality, customer support, and security. To request data updates or deletion, contact us via email below.
+            </div>
+
+            <div id="policy-terms" class="policy-content" style="display: none;">
+                <h3>Terms & Conditions</h3>
+                By accessing Loca or downloading its APK/services, users agree to use the platform lawfully and accurately. Sellers and purchasers are responsible for the authenticity of their listings, orders, and communications. Misuse, fraud, or policy violations may result in account suspension. Governed by applicable laws of India.
+            </div>
+
+            <div id="policy-refund" class="policy-content" style="display: none;">
+                <h3>Refund & Cancellation Policy</h3>
+                Applicable subscription, service, or digital delivery fees are governed by the terms shown at the time of checkout. Completed digital deliveries or activated services are generally non-refundable unless a duplicate charge or verified billing error occurs. For cancellation or billing support, contact us within 48 hours of the transaction. Approved refunds (if applicable) are processed to the original payment method within 5–7 business days.
+            </div>
+
+            <div class="contact-info">
+                <strong>Contact & Support:</strong><br>
+                Operator: Pushkar Tripathi (Loca)<br>
+                Email: your-email@example.com<br>
+                Phone: +91-6388641521<br>
+                Location: Uttar Pradesh, India
+            </div>
+        </div>
     </div>
+
+    <script>
+        function showPolicy(type, btnElement) {
+            document.getElementById('policy-privacy').style.display = type === 'privacy' ? 'block' : 'none';
+            document.getElementById('policy-terms').style.display = type === 'terms' ? 'block' : 'none';
+            document.getElementById('policy-refund').style.display = type === 'refund' ? 'block' : 'none';
+
+            document.querySelectorAll('.policy-btn').forEach(btn => btn.classList.remove('active'));
+            btnElement.classList.add('active');
+        }
+    </script>
 </body>
 </html>
